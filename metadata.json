@@ -1,0 +1,6 @@
+{
+  "name": "SwarnaERP — Jewellery Retail ERP",
+  "description": "Complete multi-branch Jewellery Retail ERP & POS for Web and Android: billing, custom orders, old-metal vouchers, inventory, rate chart, procurement, karigar job work, repairs, reports, and GST compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
