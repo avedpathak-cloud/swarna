@@ -4,17 +4,9 @@
 
 # Run and deploy your AI Studio app
 
-This contains everything you need to run your app locally.
+1.Run these in PowerShell, from the project folder:
+npm install --legacy-peer-deps
+npm run dev
 
-View your app in AI Studio: https://ai.studio/apps/d644de78-e6bb-4dac-9ca5-d015bce31d41
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+2.Option A: Allow scripts for your user (recommended, one-time)
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
